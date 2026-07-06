@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest | Library</title>
+
+    <link rel="stylesheet" href="css/library.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-book-open"></i>
+
+            <h2>BookNest</h2>
+
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="library.html" class="active">Library</a>
+            <a href="#">Dashboard</a>
+            <a href="about.html">About</a>
+
+        </nav>
+
+    </header>
+
+    <section class="library">
+
+        <h1>📚 My Library</h1>
+
+        <p>
+            Organize your books, track progress, and continue reading anytime.
+        </p>
+
+        <div class="top-bar">
+
+            <input
+                type="text"
+                placeholder="Search books..."
+                id="search">
+
+            <button id="uploadBtn">
+
+                <i class="fa-solid fa-upload"></i>
+
+                Upload Book
+
+            </button>
+
+            <input
+                type="file"
+                id="pdfUpload"
+                accept=".pdf"
+                hidden>
+
+        </div>
+
+        <div class="books-grid">
+
+            <!-- Book Card -->
+
+            <div class="book">
+
+                <i class="fa-solid fa-book"></i>
+
+                <h3>Cosmos</h3>
+
+                <p>Carl Sagan</p>
+
+                <div class="progress-bar">
+
+                    <div class="progress" style="width:65%;"></div>
+
+                </div>
+
+                <span>65% Completed</span>
+
+                <button>
+
+                    Continue Reading
+
+                </button>
+
+            </div>
+
+            <div class="book">
+
+                <i class="fa-solid fa-book"></i>
+
+                <h3>Atomic Habits</h3>
+
+                <p>James Clear</p>
+
+                <div class="progress-bar">
+
+                    <div class="progress" style="width:32%;"></div>
+
+                </div>
+
+                <span>32% Completed</span>
+
+                <button>
+
+                    Continue Reading
+
+                </button>
+
+            </div>
+
+            <div class="book">
+
+                <i class="fa-solid fa-book"></i>
+
+                <h3>Clean Code</h3>
+
+                <p>Robert C. Martin</p>
+
+                <div class="progress-bar">
+
+                    <div class="progress" style="width:90%;"></div>
+
+                </div>
+
+                <span>90% Completed</span>
+
+                <button>
+
+                    Continue Reading
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="js/library.js"></script>
+
+</body>
+
+</html>
